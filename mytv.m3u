@@ -283,11 +283,7 @@ http://103.17.193.159:5001/live/2327.m3u8
 #EXTINF:-1 tvg-id="3535" tvg-name="Mr. Bean" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/MrBean.png" tvg-language="English" tvg-type="Entertainment" group-title="Entertainment", Mr. Bean
 http://103.17.193.159:5001/live/3535.m3u8
 
-#EXTINF:-1 tvg-id="248" tvg-name="MTV" tvg-logo="http://103.17.193.159:5001/jtvimage/MTV.png" tvg-language="Hindi" tvg-type="Music" group-title="Music", MTV
-http://103.17.193.159:5001/live/248.m3u8
 
-#EXTINF:-1 tvg-id="1145" tvg-name="MTV HD" tvg-logo="http://103.17.193.159:5001/jtvimage/MTV_HD_Plus.png" tvg-language="Hindi" tvg-type="Music" group-title="Music", MTV HD
-http://103.17.193.159:5001/live/1145.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bxUoEaW.png" group-title="Entertainment",MTV India
 #EXTVLCOPT:http-referrer=https://bhoomtv.org/
@@ -299,8 +295,7 @@ https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/
 #EXTINF:-1 tvg-id="1145" tvg-name="MTV HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/MTV_HD_Plus.png" tvg-language="Hindi" group-title="Entertainment", MTV HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="EpicBharat.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s158303_ld_h15_aa.png?lock=720x540" group-title="Entertainment",Nazara (1080p)
-https://cc-p1izg43bk7sj5.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-p1izg43bk7sj5/DIYC/PMSL/IN10/Nazara_IN_B/Nazara_IN_B.m3u8
+
 
 #EXTINF:-1 tvg-id="3563" tvg-name="Pure Pink" tvg-logo="http://103.17.193.159:5001/jtvimage/PurePink.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="Entertainment", Pure Pink
 http://103.17.193.159:5001/live/3563.m3u8
@@ -321,14 +316,6 @@ https://airtelapp.shemaroo.com/shemarooumang/smil:shemarooumangadp.smil/playlist
 #EXTINF:-1 tvg-id="SonyEntertainmentTelevision.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_HD.png" group-title="Entertainment",Sony Entertainment Television HD (Tata Play)
 http://38.96.178.205/SONYHD/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="291" tvg-name="SET HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_HD.png" tvg-language="Hindi" group-title="Entertainment", SET HD
-http://103.151.60.162:2122/play/a015/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="3223" tvg-name="Shark Tank India S5" tvg-logo="http://223.25.71.211:5001/jtvimage/SharkTankIndia.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="Entertainment", Shark Tank India S5
-http://103.17.193.159:5001/live/3223.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY%20AATH.png" group-title="Entertainment",Sony Aath
-http://103.135.253.32:8080/SONY_AATH/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyKALHindi.us@SD" tvg-logo="https://i.imgur.com/9Qq8DKh.png" group-title="Entertainment",Sony KAL Hindi
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
@@ -338,10 +325,7 @@ https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/
 #EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SET_HD/images/LOGO_HD/image.png" group-title="Entertainment",Sony Entertainment
 http://38.96.178.205/SONYHD/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SET_HD/images/LOGO_HD/image.png" group-title="Entertainment",Sony Entertainment
-#EXTVLCOPT:http-referrer=https://bhoomtv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://techandeat.online/sliv/stream.m3u8?id=1000001971
+
 
 #EXTINF:-1 tvg-id="474" tvg-name="Sony Pal" tvg-logo="http://103.17.193.159:5001/jtvimage/SonyPAL.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="Entertainment", Sony Pal
 http://103.17.193.159:5001/live/474.m3u8
@@ -349,33 +333,11 @@ http://103.17.193.159:5001/live/474.m3u8
 #EXTINF:-1 tvg-id="474" tvg-name="Sony Pal" tvg-logo="http://103.17.193.159:5001/jtvimage/SonyPAL.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="Entertainment", Sony Pal
 http://103.17.193.159:5001/live/474.m3u8
 
-#EXTINF:-1 tvg-id="SonySAB.in@SD" tvg-logo="https://i.postimg.cc/SQWDqYYd/Sony-SAB.jpg" group-title="Entertainment",Sony SAB
-https://drk6xq0vhn.gpcdn.net/live/sub_hd_abr/index.m3u8
 
-#EXTINF:-1 tvg-id="154" tvg-name="Sony SAB" tvg-logo="http://103.17.193.159:5001/jtvimage/Sony_SAB.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="Entertainment", Sony SAB
-http://103.17.193.159:5001/live/154.m3u8
-
-#EXTINF:-1 tvg-id="471" tvg-name="Sony SAB HD" tvg-logo="http://103.17.193.159:5001/jtvimage/SonySAB.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="Entertainment", Sony SAB HD
-http://103.17.193.159:5001/live/471.m3u8
-
-#EXTINF:-1 tvg-id="STARPlusHD.in" tvg-logo="https://i.imgur.com/xWxNy3L.png" group-title="Entertainment",STAR PLUS
-http://103.135.253.32:8080/STAR-PLUS/index.m3u8
-
-#EXTINF:-1 tvg-id="1132" tvg-name="Star Plus HD" tvg-logo="http://103.17.193.159:5001/jtvimage/StarPlusHD1.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="Entertainment", Star Plus HD
-http://103.17.193.159:5001/live/mpd/1132.m3u8
-
-
-#EXTINF:-1 tvg-id="931" tvg-name="Star Bharat HD" tvg-logo="http://103.17.193.159:5001/jtvimage/StarBharatHD1.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="Entertainment", Star Bharat HD
-http://103.17.193.159:5001/live/931.m3u8
-
-#EXTINF:-1 tvg-id="1143" tvg-name="Star Utsav" tvg-logo="http://103.17.193.159:5001/jtvimage/StarUtsav1.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="Entertainment", Star Utsav
-http://103.17.193.159:5001/live/1143.m3u8
 
 #EXTINF:-1 tvg-id="3088" tvg-name="Sun Neo HD" tvg-logo="http://103.17.193.159:5001/jtvimage/SUN_Neo.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="Entertainment", Sun Neo HD
 http://103.17.193.159:5001/live/3088.m3u8
 
-#EXTINF:-1 tvg-id="161" tvg-name="Colors 1 HD" tvg-logo="" tvg-language="English" group-title="Entertainment", Superhitz
-http://103.151.60.162:2122/play/a02f/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="IN3800002VK" tvg-name="The Lallantop" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800002VK_20251015T010515SQUARE.png" group-title="Entertainment",The Lallantop
 https://jmp2.uk/stvp-IN3800002VK
@@ -390,8 +352,6 @@ https://yuppnimrestreammum.akamaized.net/260723/smil:starplusuk1.smil/playlist.m
 #EXTINF:-1 tvg-id="ZeeTalkies.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TALKIES/images/LOGO_HD/LOGO_HD_image.png" group-title="Entertainment",Zee Talkies (576p)
 http://107.167.16.138/zeetalkies/index.m3u8?token=test
 
-#EXTINF:-1 tvg-id="ZeeTV.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TV/images/LOGO_HD/LOGO_HD_image.png" group-title="Entertainment",Zee TV (576p)
-http://103.151.60.162:2122/play/a01u/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="ZeeTV.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TV/images/LOGO_HD/LOGO_HD_image.png" group-title="Entertainment",Zee TV HD (720p) [Geo-blocked]
 http://41.205.93.154/ZEE-TV/index.m3u8
@@ -516,8 +476,7 @@ http://200.115.120.1:8000/play/ca99/index.m3u8
 
 Game and Esports
 
-#EXTINF:-1 tvg-id="3204" tvg-name="Penta TV" tvg-logo="https://i.postimg.cc/7h3Kpj8F/ch639-425-305.png" tvg-language="English" group-title="Game and Esports", Bein @
-http://2806-2026.gold:8089/live/1826465239420/4192874740371/85691310.ts
+
 
 #EXTINF:-1 tvg-id="1163" tvg-name="JioGames HD" tvg-logo="http://103.17.193.159:5001/jtvimage/JioGamesHD1.png" tvg-language="English" tvg-type="Sports" group-title="Game and Esports", JioGames HD
 http://103.17.193.159:5001/live/1163.m3u8
@@ -528,8 +487,7 @@ http://103.17.193.159:5001/live/1163.m3u8
 #EXTINF:-1 tvg-id="3204" tvg-name="Penta TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Penta_TV.png" tvg-language="English" group-title="Game and Esports", Penta TV
 http://103.17.193.159:5001/live/3204.m3u8
 
-#EXTINF:-1 tvg-id="CartoonClassics.pl@FAST" tvg-logo="https://i.postimg.cc/qMVCZz7p/images.jpg" group-title="Game and Esports",Via x esports
-http://38.44.109.41:8003/play/a0cy/index.m3u8
+
 
 
 
@@ -556,47 +514,7 @@ http://107.167.16.138/zeezesthd/index.m3u8?token=test
 
 Infotainment
 
-#EXTINF:-1 tvg-id="566" tvg-name="Animal Planet Hindi" tvg-logo="http://103.17.193.159:5001/jtvimage/AnimalPlanetHin1.png" tvg-language="Hindi" tvg-type="Infotainment" group-title="Infotainment", Animal Planet Hindi
-http://103.17.193.159:5001/live/566.m3u8
 
-#EXTINF:-1 tvg-id="567" tvg-name="Animal Planet English" tvg-logo="http://193.17.193.159:5001/jtvimage/AnimalPlanetEng1.png" tvg-language="English" tvg-type="Infotainment" group-title="Infotainment", Animal Planet English
-http://103.17.193.159:5001/live/567.m3u8
-#EXTINF:-1 tvg-id="566" tvg-name="Animal Planet Hindi" tvg-logo="http://103.17.193.159:5001/jtvimage/AnimalPlanetHin1.png" tvg-language="Hindi" tvg-type="Infotainment" group-title="Infotainment", Animal Planet Hindi
-http://103.17.193.159:5001/live/566.m3u8
-
-#EXTINF:-1 tvg-id="575" tvg-name="Discovery Hindi" tvg-logo="http://103.17.193.159:5001/jtvimage/DiscoveryHin1.png" tvg-language="Hindi" tvg-type="Infotainment" group-title="Infotainment", Discovery Hindi
-http://103.17.193.159:5001/live/575.m3u8
-
-#EXTINF:-1 tvg-id="575" tvg-name="Discovery Hindi" tvg-logo="http://103.17.193.159:5001/jtvimage/DiscoveryHin1.png" tvg-language="Hindi" tvg-type="Infotainment" group-title="Infotainment", Discovery Hindi
-http://103.17.193.159:5001/live/575.m3u8
-
-#EXTINF:-1 tvg-id="3444" tvg-name="Discovery HD Hindi" tvg-logo="http://103.17.193.159:5001/jtvimage/DiscoveryHDHin1.png" tvg-language="Hindi" tvg-type="Infotainment" group-title="Infotainment", Discovery HD Hindi
-http://103.17.193.159:5001/live/3444.m3u8
-http://14.96.244.82:5001/live/3444.m3u8
-
-#EXTINF:-1 tvg-id="568" tvg-name="Discovery Science English" tvg-logo="http://103.17.193.159:5001/jtvimage/DiscoveryScienceEng.png" tvg-language="English" tvg-type="Infotainment" group-title="Infotainment", Discovery Science English
-http://103.17.193.159:5001/live/568.m3u8
-
-#EXTINF:-1 tvg-id="541" tvg-name="Discovery Turbo" tvg-logo="http://103.17.193.159:5001/jtvimage/DiscoveryTurbo1.png" tvg-language="English" tvg-type="Infotainment" group-title="Infotainment", Discovery Turbo
-http://103.17.193.159:5001/live/541.m3u8
-
-#EXTINF:-1 tvg-id="578" tvg-name="History TV18 HD Hindi" tvg-logo="http://103.17.193.159:5001/jtvimage/History_18_Hindi.png" tvg-language="Hindi" tvg-type="Infotainment" group-title="Infotainment", History TV18 HD Hindi
-http://103.17.193.197:5001/live/578.m3u8
-
-#EXTINF:-1 tvg-id="527" tvg-name="Investigation Discovery Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/IDHindi.png" tvg-language="Hindi" group-title="Infotainment", Investigation Discovery Hindi
-http://103.17.193.159:5001/live/527.m3u8
-
-#EXTINF:-1 tvg-id="527" tvg-name="Investigation Discovery Hindi" tvg-logo="http://223.25.71.211:5001/jtvimage/IDHindi1.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="Entertainment", Investigation Discovery Hindi
-http://103.17.193.159:5001/live/527.m3u8
-
-#EXTINF:-1 tvg-id="527" tvg-name="Investigation Discovery Hindi" tvg-logo="http://103.17.193.159:5001/jtvimage/IDHindi1.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="Entertainment", Investigation Discovery Hindi
-http://103.17.193.159:5001/live/527.m3u8
-
-#EXTINF:-1 tvg-id="1335" tvg-name="National Geographic HD" tvg-logo="http://103.17.193.159:5001/jtvimage/NationalGeographicHD1.png" tvg-language="English" tvg-type="Infotainment" group-title="Infotainment", National Geographic HD
-http://103.17.193.159:5001/live/1373.m3u8
-
-#EXTINF:-1 tvg-id="1332" tvg-name="Nat Geo Wild HD" tvg-logo="http://103.17.193.159:5001/jtvimage/NatGeoWildHD1.png" tvg-language="English" tvg-type="Infotainment" group-title="Infotainment", Nat Geo Wild HD
-http://103.17.193.159:5001/live/1332.m3u8
 
 
 EXTINF:-1 tvg-id="823" tvg-name="Sony BBC Earth SD" tvg-logo="http://10.17.193.159:5001/jtvimage/Sony_BBC_Earth_SD.png" tvg-language="English" tvg-type="Infotainment" group-title="Infotainment", Sony BBC Earth SD
